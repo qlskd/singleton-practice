@@ -3,7 +3,7 @@
 
 ## 1. 실습 정보
 - 언어: Python
-- 실행 환경: Python 3.x
+- 실행 환경: Python 3.14.0
 - 주제: Singleton Pattern 구현
 
 ## 2. 실행 방법
